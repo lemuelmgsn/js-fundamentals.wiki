@@ -1,3 +1,16 @@
+## Chapter Recap
+
+* Convert from a number to a string: value.toString()
+* NaN stands for Not a Number
+* NaN is often a sign of a bug.
+* Convert from string to number Number.parseInt(value, 10).
+* Number.parseInt() is the name of the function you're calling.
+* 10 is the radix which you should specify.
+* Make sure to always specify the radix to avoid unpleasant surprises.
+* The remainder operator (%) returns the division remainder between 2 numbers.
+
+***
+
 ## Converting string to number
 
 In some scenarios (explained below), you'd like to convert from a string to a number. For that, you'd have to use the `Number.parseInt()` method.
@@ -37,6 +50,7 @@ Here are some examples:
 1. Rond alles normaal af
 2. Rond alles naar beneden af
 3. Rond alles naar boven af
+
 
 ```
 1.
