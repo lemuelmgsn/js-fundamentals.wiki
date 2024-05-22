@@ -26,3 +26,31 @@ The `Number.parseInt()` method will try to convert the string it receives into a
 Number.parseInt("123abc", 10); // 123
 Number.parseInt("5 meters", 10); // 5
 ```
+
+***
+## Number methods
+
+While there are some other methods you could call on numbers, they are not very commonly used. What is commonly used, however, is the Math object which contains methods such as min(), max(), round(), etc.
+
+Here are some examples:
+
+1. Rond alles normaal af
+2. Rond alles naar beneden af
+3. Rond alles naar boven af
+
+```
+1.
+Math.round(2.1); // 2
+Math.round(2.6); // 3
+Math.round(2.5); // 3
+
+2.
+Math.floor(2.1); // 2
+Math.floor(2.6); // 2
+Math.floor(2.5); // 2
+
+3.
+Math.ceil(2.1); // 3
+Math.ceil(2.6); // 3
+Math.ceil(2.5); // 3
+```
